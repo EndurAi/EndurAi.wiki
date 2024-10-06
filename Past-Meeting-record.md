@@ -11,20 +11,18 @@
 * check name on discord
 * on github organizations create a team from main page add team admin and coach maintainer
 * for planning scrum board 
-* 	start sprint 1
-* 	create 11 done in Si
-* 	epics = huge feature merging for similar user story (ex authentication workout) 
+	start sprint 1
+	create 11 done in Si
+	epics = huge feature merging for similar user story (ex authentication workout) 
 
 * for 1 sprint choose 1-2 epic
 
 * po make sure that product backlog is well filles 20-30 every week even if we are not gonna do every thing
 * user stories more specific users
 * add account deletion
-
 * report estimated and real time only for task
-
 * Issue logic:
-* from task, create a issue and then create branch work on it, then pull request (review) and when finished it goes in done.
+        from task, create a issue and then create branch work on it, then pull request (review) and when finished it goes in done.
 * fill stand up, discord link
 * do a wiki for convention and use dataclass
 
