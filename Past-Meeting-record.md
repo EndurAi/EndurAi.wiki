@@ -12,8 +12,8 @@
 * on github organizations create a team from main page add team admin and coach maintainer
 * for planning scrum board 
 	> start sprint 1
-> 	create 11 done in Si
-> 	epics = huge feature merging for similar user story (ex authentication workout) 
+        > create 11 done in Si
+        > epics = huge feature merging for similar user story (ex authentication workout) 
 
 * for 1 sprint choose 1-2 epic
 
