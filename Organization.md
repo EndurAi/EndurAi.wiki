@@ -1,9 +1,10 @@
 # Organization
 ## Scrum master:
-  S1 -
+   S1 -
 
-  S2 Radu
+   S2 Radu
 
 ## Project owner:
-  S1 -
-  S2 Nada
+   S1 -
+
+   S2 Nada
