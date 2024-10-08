@@ -24,3 +24,5 @@
 * fill stand up, discord link
 * do a wiki for convention and use dataclass
 
+## 08.10.2024 (in person)
+ Standup template link
