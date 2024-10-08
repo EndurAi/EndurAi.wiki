@@ -25,4 +25,4 @@
 * do a wiki for convention and use dataclass
 
 ## 08.10.2024 (in person)
- Standup template link
+ Standup template [link](https://docs.google.com/spreadsheets/d/1-by30Kr6CBIrOlefMhnBJnQ0bpk9U6lvII5stKcESjo/edit?usp=sharing).
