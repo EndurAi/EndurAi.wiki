@@ -1,5 +1,9 @@
 # Past meetings:
 
+##Meeting review
+Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQO3VDIYXu7o6N0NVU7d1EtgLSfDo/edit?usp=sharing_eil&ts=670546cd).
+
+
 ## 01.10.2024 (in person)
 * Divide task for the warmup setup
 * Assign tasks to each team member for Friday 04 October
@@ -23,10 +27,6 @@
         from task, create a issue and then create branch work on it, then pull request (review) and when finished it goes in done.
 * fill stand up, discord link
 * do a wiki for convention and use dataclass
-
-## 08.10.2024 (in person)
- Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQO3VDIYXu7o6N0NVU7d1EtgLSfDo/edit?usp=sharing_eil&ts=670546cd).
-
 
 ## 11.10.2024 (online)
 * Discuss the advancement of our respective tasks
