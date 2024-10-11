@@ -33,4 +33,8 @@
 
 ## 04.10.2024 (with coaches)
 
+* improve coverage of testing 80 %
+* for next friday 9:45 already plan sprint backlog and have a product well filled
+* fill one document meeting and sprint review
+* apk from an new CI
 * 
