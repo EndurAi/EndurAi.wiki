@@ -1,6 +1,6 @@
 # Team Organization
 ## Next meeting:
-Tuesday 15 October at 17:15
+Tuesday 18 October at 10:00 with coaches
 ## Scrum master:
 S1 -
 
