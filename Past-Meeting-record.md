@@ -42,5 +42,6 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * apk from an new CI
 ## 15.10.2024 (in person)
 * Talk about our advancement
-
+## 17.10.2024 (online)
+*Talk about our advancement and plan M1.
 
