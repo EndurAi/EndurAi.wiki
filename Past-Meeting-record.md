@@ -45,3 +45,7 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 ## 17.10.2024 (online)
 *Talk about our advancement and plan M1.
 
+## 18.10.2024 (with coaches)
+
+* Always launch the loading screen and only go to overview when all datas are fetched.
+*
