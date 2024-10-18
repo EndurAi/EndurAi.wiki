@@ -1,6 +1,6 @@
 # Individual Retrospective
 
-Shayan: https://docs.google.com/spreadsheets/d/1Mp3dhKavEjX2LdW-RnBX9yFvVfdHn0q1BdcohiWgDKg/edit?usp=drivesdk
+Shayan: [Link to document](https://docs.google.com/spreadsheets/d/1Mp3dhKavEjX2LdW-RnBX9yFvVfdHn0q1BdcohiWgDKg/edit?usp=drivesdk)
 
 Nada: ([Link to Document](https://docs.google.com/spreadsheets/d/1hXvmb8FtaZimFp4jGwvTxtZRshzJd8Z5qMxOAWw702I/edit?gid=1879341638#gid=1879341638))
 
