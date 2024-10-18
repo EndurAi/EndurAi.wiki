@@ -2,7 +2,7 @@
 
 Shayan:
 
-Nada:
+Nada: ([Link to Document]https://docs.google.com/spreadsheets/d/1hXvmb8FtaZimFp4jGwvTxtZRshzJd8Z5qMxOAWw702I/edit?gid=1879341638#gid=1879341638)
 
 Alec:
 
