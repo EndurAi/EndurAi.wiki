@@ -10,5 +10,5 @@ Radu: ([Link to Document](https://docs.google.com/spreadsheets/d/1QFXt8j7AZwNU5Y
 
 Louis: [Link to Document](https://docs.google.com/spreadsheets/d/1puVct_2ZBLeipqhH5IjT4RUsytzjyW6XbcriuDedtyo/edit?gid=1879341638#gid=1879341638) 
 
-Diego:
+Diego: [Link to Document](https://docs.google.com/spreadsheets/u/1/d/15jrdw9UmWMxM6gL8NUvbDFA7R7n81jvaAtkpMrUvsRQ/htmlview#)
  
