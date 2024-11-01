@@ -56,5 +56,5 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 ## 31.10.2024 (online)
 * Discuss the advancement of our respective tasks
 
-## 01.11.2024 (online)
+## 01.11.2024 (with coaches)
 * 
