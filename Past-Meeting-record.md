@@ -57,4 +57,9 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * Discuss the advancement of our respective tasks
 
 ## 01.11.2024 (with coaches)
-* 
+* delete account from auth part and not from firebase
+* live demo should really be coherent and not break the character
+* if for example we have some fix of color create a fix branch
+* for architecture use specific entities so that everybody can understand
+* improve mockup
+* ux improve
