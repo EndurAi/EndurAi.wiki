@@ -17,6 +17,7 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * for planning scrum board 
   > start sprint 1,  create 11 done in Si, epics = huge feature merging for similar user story (ex authentication workout)
 
+
 * for 1 sprint choose 1-2 epic
 
 * po make sure that product backlog is well filles 20-30 every week even if we are not gonna do every thing
@@ -48,4 +49,12 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 ## 18.10.2024 (with coaches)
 
 * Always launch the loading screen and only go to overview when all datas are fetched.
-*
+
+## 29.10.2024 (in person)
+* Discuss the advancement of our respective tasks
+
+## 31.10.2024 (online)
+* Discuss the advancement of our respective tasks
+
+## 01.11.2024 (online)
+* 
