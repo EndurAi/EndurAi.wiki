@@ -63,3 +63,15 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * for architecture use specific entities so that everybody can understand
 * improve mockup
 * ux improve
+
+## 05.11.2024 (in-peron)
+* Talk our respective advancement
+
+## 07.11.2024 (online)
+* Talk our respective advancement
+
+## 08.11.2024 (with coaches)
+* finish really good one epic (close to final form) maybe workout creation.
+* prepare sprint 6 before M2.
+* earlier PR
+* don't hesitate to divied code into composables for ui
