@@ -74,4 +74,4 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * finish really good one epic (close to final form) maybe workout creation.
 * prepare sprint 6 before M2.
 * earlier PR
-* don't hesitate to divied code into composables for ui
+* don't hesitate to divie code into composables for ui
