@@ -74,4 +74,18 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * finish really good one epic (close to final form) maybe workout creation.
 * prepare sprint 6 before M2.
 * earlier PR
-* don't hesitate to divie code into composables for ui
+* don't hesitate to divide code into composables for ui
+
+## 12.11.2024 (in-peron)
+* Talk our respective advancement
+
+## 14.11.2024 (online)
+* Talk our respective advancement
+
+## 15.11.2024 (with coaches)
+* improve the style of the ui
+* video raw not good and change the colours 
+* Start button less wide
+* add some shadow to give relief 
+* remove gray background and move view all next to my workout sessions and when clicking it expand the list
+* write in the wiki what we use of the API
