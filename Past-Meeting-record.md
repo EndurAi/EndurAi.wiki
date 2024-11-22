@@ -89,3 +89,17 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * add some shadow to give relief 
 * remove gray background and move view all next to my workout sessions and when clicking it expand the list
 * write in the wiki what we use of the API
+
+## 19.11.2024 (in-peron)
+* Talk our respective advancement
+
+## 21.11.2024 (online)
+* Talk our respective advancement
+
+## 22.11.2024 (with coaches)
+* Documentation in big composables
+* Review navigation (for example navigation goback useless in main screen)
+* pack the parameters for function parameters
+* improve coverage on UI screens
+* now focus on core high quality features
+* ui !!!
