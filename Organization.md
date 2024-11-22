@@ -16,6 +16,14 @@ S5 Louis
 
 S6 Shayan
 
+S7 Radu
+
+S8 Nada
+
+S9 Alec
+
+S10 Diego
+
 ## Project owner:
 
 
@@ -30,6 +38,14 @@ S4 Louis
 S5 Shayan
 
 S6 Radu
+
+S7 Nada
+
+S8 Alec
+
+S9 Diego
+
+S10 Louis
 
 
 ## Team review:
