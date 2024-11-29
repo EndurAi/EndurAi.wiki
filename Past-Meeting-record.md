@@ -111,4 +111,6 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * Talk our respective advancement
 
 ## 29.11.2024 (with coaches)
+* we could work on a main scaffold but in later sprints
+* implement an offline mode
 
