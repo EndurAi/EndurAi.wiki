@@ -103,3 +103,12 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * improve coverage on UI screens
 * now focus on core high quality features
 * ui !!!
+
+## 26.11.2024 (in-peron)
+* Talk our respective advancement
+
+## 28.11.2024 (online)
+* Talk our respective advancement
+
+## 29.11.2024 (with coaches)
+
