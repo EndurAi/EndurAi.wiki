@@ -114,3 +114,11 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 * we could work on a main scaffold but in later sprints
 * implement an offline mode
 
+## 3.12.2024 (in-peron)
+* Talk our respective advancement
+
+## 5.12.2024 (online)
+* Talk our respective advancement
+
+## 6.12.2024 (with coaches)
+* Talk our best review and pr
