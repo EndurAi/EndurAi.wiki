@@ -122,3 +122,13 @@ Standup template [link](https://docs.google.com/spreadsheets/d/17wufcAmO5xB_SstQ
 
 ## 6.12.2024 (with coaches)
 * Talk our best review and pr
+
+## 10.12.2024 (in-peron)
+* Talk our respective advancement
+
+## 12.12.2024 (online)
+* Talk our respective advancement
+
+## 13.12.2024 (with coaches)
+* wiki readme have to be clean
+* ellipsis for text
